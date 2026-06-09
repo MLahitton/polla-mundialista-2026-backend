@@ -1,0 +1,6 @@
+@PollaMundialista2026.Api_HostAddress = http://localhost:5266
+
+GET {{PollaMundialista2026.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

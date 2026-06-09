@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/Api/">
+    <Project Path="Api/PollaMundialista2026.Api.csproj" />
+  </Folder>
+  <Folder Name="/Application/">
+    <Project Path="Application/PollaMundialista2026.Application.csproj" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="Domain/PollaMundialista2026.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/PollaMundialista2026.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/IntegrationTests/">
+    <Project Path="tests/IntegrationTests/PollaMundialista2026.IntegrationTests.csproj" />
+  </Folder>
+  <Folder Name="/tests/UnitTests/">
+    <Project Path="tests/UnitTests/PollaMundialista2026.UnitTests.csproj" />
+  </Folder>
+</Solution>
